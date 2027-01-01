@@ -1,1 +1,19 @@
-.projects{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:25px}.project{padding:0;overflow:hidden;transition:transform .2s,box-shadow .2s}.project:hover{transform:translateY(-5px);box-shadow:0 18px 40px #0f172a18}.project img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#f1f5f9;padding:12px}.project-body{padding:24px}.project-type{font-size:.73rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800;color:#2563eb;margin-bottom:8px}.project-body p:not(.project-type){margin-bottom:0}.other-projects{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:25px}.other-projects .card{height:100%}@media(max-width:760px){.projects,.other-projects{grid-template-columns:1fr}}
+/* Featured project and project gallery layouts */
+.featured-section{padding-top:12px}
+.featured-project{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;background:#fff;border:1px solid #dbe5f2;border-radius:22px;padding:22px;box-shadow:0 18px 42px #0f172a12}
+.featured-image{background:#f1f5f9;border-radius:16px;padding:16px;min-height:310px;display:grid;place-items:center}
+.featured-image img{width:100%;max-height:420px;object-fit:contain;border-radius:10px}
+.featured-copy{padding:14px 12px}
+.featured-copy h2{margin-bottom:14px}
+.featured-copy p:not(.eyebrow){margin-bottom:12px}
+.projects{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:25px}
+.project{padding:0;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.project:hover{transform:translateY(-5px);box-shadow:0 18px 40px #0f172a18}
+.project img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#f1f5f9;padding:12px}
+.project-body{padding:24px}
+.project-type{font-size:.73rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800;color:#2563eb;margin-bottom:8px}
+.project-body p:not(.project-type){margin-bottom:0}
+.other-projects{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:25px}
+.other-projects .card{height:100%}
+@media(max-width:850px){.featured-project{grid-template-columns:1fr}.featured-image{min-height:220px}.featured-image img{max-height:340px}}
+@media(max-width:760px){.projects,.other-projects{grid-template-columns:1fr}.featured-project{padding:14px}.featured-copy{padding:10px 4px}}
